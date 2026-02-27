@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avatar: Fire and Ash Landing Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <header class="navbar">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#">Movies</a></li>
+                <li><a href="#">Categories</a></li>
+                <li><a href="#">About</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+           <a href="/signup" class="btn btn-signup" style="text-decoration: none;">Sign Up</a>
+           <a href="/signin" style="text-decoration: none;" class="btn btn-signin">Sign In</a>
+</div>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Avatar: Fire and Ash (2025)</h1>
+            <p>
+                is an epic sci-fi action film directed by James Cameron, following Jake Sully and Neytiri
+                as they navigate grief after Neteyam's death. The family encounters a new, aggressive Na'vi
+                tribe known as the Ash People, led by the fiery Varang, while the RDA human threat continues.
+            </p>
+            <div class="hero-actions">
+                <button class="btn btn-trailer">Watch Trailer</button>
+                <button class="btn btn-book">Book Ticket</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
